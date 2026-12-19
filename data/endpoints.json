@@ -1,0 +1,1774 @@
+[
+  {
+    "path": "/active/calendar",
+    "summary": "活动日历",
+    "category": "活动日历",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "mode",
+        "type": "string",
+        "required": false,
+        "description": "day：单日日常和本周周报；list：多日日常。北京时间 7 点换日。"
+      },
+      {
+        "name": "num",
+        "type": "integer",
+        "required": false,
+        "description": "天数（0～15）。day：距今天数；list：今天前后各 num 天。"
+      }
+    ]
+  },
+  {
+    "path": "/active/celebs",
+    "summary": "地图活动",
+    "category": "活动日历",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "活动名称：楚天社、云从社、披风会、穹野卫。"
+      }
+    ]
+  },
+  {
+    "path": "/arena/awesome",
+    "summary": "名剑排行",
+    "category": "名剑相关",
+    "level": 1,
+    "ticket": true,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "排名数量，范围 1～100。"
+      },
+      {
+        "name": "mode",
+        "type": "integer",
+        "required": false,
+        "description": "比赛模式：22、33、55。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      }
+    ]
+  },
+  {
+    "path": "/arena/recent",
+    "summary": "名剑战绩",
+    "category": "名剑相关",
+    "level": 1,
+    "ticket": true,
+    "params": [
+      {
+        "name": "mode",
+        "type": "integer",
+        "required": false,
+        "description": "比赛模式：0 全部，或 22、33、55。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名或角色 ID。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/arena/schools",
+    "summary": "名剑统计",
+    "category": "名剑相关",
+    "level": 1,
+    "ticket": true,
+    "params": [
+      {
+        "name": "mode",
+        "type": "integer",
+        "required": false,
+        "description": "比赛模式：22、33、55。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      }
+    ]
+  },
+  {
+    "path": "/auction/records",
+    "summary": "阵营拍卖",
+    "category": "阵营竞拍",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "记录数量，范围 1～100。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "description": "物品名称，支持部分名称匹配。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/battle/records",
+    "summary": "帮战记录",
+    "category": "帮战记录",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/calcd/attribute",
+    "summary": "装备属性",
+    "category": "角色属性",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "description": "calcd：装备详情与属性面板；其他值：客户端原始装备。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/calcd/detail",
+    "summary": "装备详情",
+    "category": "角色属性",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "description": "calcd：装备详情与属性面板；其他值：客户端原始装备。"
+      },
+      {
+        "name": "kungfu",
+        "type": "string",
+        "required": true,
+        "description": "心法完整名称。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true,
+        "description": "配装类型：秘境挑战、竞技对抗、休闲或通用。"
+      }
+    ]
+  },
+  {
+    "path": "/calcd/records",
+    "summary": "装备历史",
+    "category": "角色属性",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/card/detail",
+    "summary": "名片详情",
+    "category": "角色名片",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/card/random",
+    "summary": "随机名片",
+    "category": "角色名片",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "body",
+        "type": "string",
+        "required": false,
+        "description": "体型名称。"
+      },
+      {
+        "name": "force",
+        "type": "string",
+        "required": false,
+        "description": "门派名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/card/record",
+    "summary": "名片记录",
+    "category": "角色名片",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/card/records",
+    "summary": "名片历史",
+    "category": "角色名片",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "like",
+        "type": "boolean",
+        "required": false,
+        "description": "是否只看已点赞的名片。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/chitu/records",
+    "summary": "今日赤兔",
+    "category": "赤兔查询",
+    "level": 2,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/chitu/week/records",
+    "summary": "本周赤兔",
+    "category": "赤兔查询",
+    "level": 2,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/choice/answer",
+    "summary": "答案之书",
+    "category": "趣味选择",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/choice/drink",
+    "summary": "喝什么",
+    "category": "趣味选择",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/choice/food",
+    "summary": "吃什么",
+    "category": "趣味选择",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/event/collect",
+    "summary": "奇遇汇总",
+    "category": "角色奇遇",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "num",
+        "type": "integer",
+        "required": false,
+        "description": "统计最近多少天，范围 1～30。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/event/recent",
+    "summary": "近期奇遇",
+    "category": "角色奇遇",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "记录数量，范围 1～50。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/event/records",
+    "summary": "奇遇记录",
+    "category": "角色奇遇",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "full",
+        "type": "integer",
+        "required": false,
+        "description": "1：包含未触发的奇遇。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称或区服角色 ID（roleId）。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/event/statistics",
+    "summary": "奇遇统计",
+    "category": "角色奇遇",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "记录数量，范围 1～100。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "普通或绝世奇遇名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；不填查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/event/strategy",
+    "summary": "奇遇攻略",
+    "category": "角色奇遇",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "奇遇名称，支持宠物奇遇。"
+      }
+    ]
+  },
+  {
+    "path": "/exam/search",
+    "summary": "科举答案",
+    "category": "科举搜索",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～20。"
+      },
+      {
+        "name": "subject",
+        "type": "string",
+        "required": true,
+        "description": "题目关键词或拼音，忽略大小写。"
+      }
+    ]
+  },
+  {
+    "path": "/firework/records",
+    "summary": "烟花记录",
+    "category": "烟花事件",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "每页条数，至少 1 条。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "page",
+        "type": "integer",
+        "required": false,
+        "description": "页码，从 1 开始。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/food/list",
+    "summary": "小吃小药",
+    "category": "小吃小药",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "description": "心法全名；留空查询全部。"
+      }
+    ]
+  },
+  {
+    "path": "/fraud/detail",
+    "summary": "骗子查询",
+    "category": "骗子查询",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名。"
+      },
+      {
+        "name": "uid",
+        "type": "integer",
+        "required": true,
+        "description": "角色 UID，100000～4000000000。"
+      }
+    ]
+  },
+  {
+    "path": "/home/flower",
+    "summary": "家园鲜花",
+    "category": "家园相关",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "map",
+        "type": "string",
+        "required": false,
+        "description": "地图名称；留空查询全部。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "description": "鲜花名称；留空查询全部。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/mech/decrypt",
+    "summary": "秘境方位",
+    "category": "秘境方位",
+    "level": 1,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/mentor/search",
+    "summary": "师徒列表",
+    "category": "师徒相关",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "keyword",
+        "type": "string",
+        "required": false,
+        "description": "匹配角色名或留言；留空或 0 不筛选。"
+      },
+      {
+        "name": "label",
+        "type": "integer",
+        "required": false,
+        "description": "1：师傅收徒；2：徒弟拜师。"
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～500；超量随机抽取。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/monster/forward",
+    "summary": "百战首领",
+    "category": "百战记录",
+    "level": 2,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/monster/records",
+    "summary": "角色百战",
+    "category": "百战记录",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名或角色 ID。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/news/announce",
+    "summary": "维护公告",
+    "category": "新闻公告",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量（1～50）。"
+      }
+    ]
+  },
+  {
+    "path": "/news/records",
+    "summary": "新闻资讯",
+    "category": "新闻公告",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量（1～50）。"
+      }
+    ]
+  },
+  {
+    "path": "/raid/rewards",
+    "summary": "副本掉落",
+    "category": "秘境掉落",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "boss",
+        "type": "string",
+        "required": false,
+        "description": "首领名称，留空返回该副本全部首领。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "description": "副本名称或难度简称，留空默认当季最新团本最高难度；难度与副本名有无空格均可，支持如 洛阳之战、25人普通洛阳之战、洛阳之战25pt、25pt、pt、yx、10pt、yx冷龙峰。"
+      }
+    ]
+  },
+  {
+    "path": "/raid/simulate",
+    "summary": "模拟黑本",
+    "category": "秘境掉落",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "boss",
+        "type": "string",
+        "required": false,
+        "description": "首领名称，留空返回该副本全部首领。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": false,
+        "description": "副本名称或难度简称，留空默认当季最新团本最高难度；难度与副本名有无空格均可，支持如 洛阳之战、25人普通洛阳之战、洛阳之战25pt、25pt、pt、yx、10pt、yx冷龙峰。"
+      }
+    ]
+  },
+  {
+    "path": "/ranch/chat",
+    "summary": "马场预告",
+    "category": "马场查询",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/ranch/records",
+    "summary": "马场事件",
+    "category": "马场查询",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "expired",
+        "type": "integer",
+        "required": false,
+        "description": "过期预告：0 隐藏，1 无有效预告时显示。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/battle",
+    "summary": "绝境战场",
+    "category": "排行榜单",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "可选值：绝境名士录、龙门天命榜、荒漠霸王榜、独步尊者榜、喋血枭雄录、佛系圣手榜、瀚海兵甲榜。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/castle",
+    "summary": "据点贡献",
+    "category": "排行榜单",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "可选值：不空关、世外坡、凛风堡、凤鸣堡、千岩关、卧龙坡、啖杏林、大理山城、惊虬谷、扶风郡、日月崖、枫湖寨、武王城、澜沧城、激流坞、烈日岗、盘龙坞、神池岭、秋雨堡、红莲岗、逐鹿坪、金门关、霜戈堡、青云坞、飞沙关、龙门镇。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/contest",
+    "summary": "武林争霸",
+    "category": "排行榜单",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "camp",
+        "type": "integer",
+        "required": false,
+        "description": "1：浩气盟；2：恶人谷。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/guild",
+    "summary": "帮会排行",
+    "category": "排行榜单",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "可选值：恶人神兵宝甲五十强、恶人爱心帮会五十强、浩气神兵宝甲五十强、浩气爱心帮会五十强、本周浩气五十强、本周恶人五十强、赛季浩气五十强、赛季恶人五十强、上周浩气五十强、上周恶人五十强。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/jianghu",
+    "summary": "江湖排行",
+    "category": "排行榜单",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "可选值：江湖浪客榜、捕快荣誉榜。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/ladder",
+    "summary": "跨服名剑",
+    "category": "排行榜单",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "mode",
+        "type": "integer",
+        "required": false,
+        "description": "0：2v2；1：3v3；2：5v5。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/records",
+    "summary": "个人排行",
+    "category": "排行榜单",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "可选值：老江湖五十强、庐园广记一百强、兵甲藏家五十强、薪火相传五十强、名师五十强、名士五十强、恶人后勤一百强、浩气后勤一百强、恶人英雄五十强、浩气英雄五十强、本周恶人一百强、本周浩气一百强。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/trials",
+    "summary": "试炼之地",
+    "category": "排行榜单",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "kungfu",
+        "type": "string",
+        "required": true,
+        "description": "心法名称，含悟的榜单需带「·悟」。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/rank/wanted",
+    "summary": "决斗挑战",
+    "category": "排行榜单",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "mode",
+        "type": "integer",
+        "required": false,
+        "description": "1：公开；2：私密。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/recruit/search",
+    "summary": "团队招募",
+    "category": "团队招募",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "keyword",
+        "type": "string",
+        "required": false,
+        "description": "匹配活动、团长或内容；留空或 0 不筛选。"
+      },
+      {
+        "name": "label",
+        "type": "integer",
+        "required": false,
+        "description": "1：本服；2：跨服；3：本服+跨服。"
+      },
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，20～500。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/reward/statistics",
+    "summary": "掉落统计",
+    "category": "掉落统计",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～100。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品名称，支持部分匹配。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/role/achievement",
+    "summary": "资历分布",
+    "category": "资历分布",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "class",
+        "type": "integer",
+        "required": false,
+        "description": "1：江湖行；2：独步江湖；3：合并。省略时使用 class_。"
+      },
+      {
+        "name": "class_",
+        "type": "integer",
+        "required": false,
+        "description": "分类参数别名，仅在未传 class 时生效，取值 1、2、3。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      },
+      {
+        "name": "subclass",
+        "type": "string",
+        "required": false,
+        "description": "仅筛选 total，未匹配时保留完整分类。"
+      }
+    ]
+  },
+  {
+    "path": "/role/detail",
+    "summary": "角色详情",
+    "category": "角色信息",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名称或角色 ID。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/role/online/status",
+    "summary": "角色在线",
+    "category": "角色信息",
+    "level": 1,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/sand/records",
+    "summary": "沙盘据点",
+    "category": "阵营沙盘",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/saohua/content",
+    "summary": "舔狗日志",
+    "category": "骚话语录",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/saohua/context",
+    "summary": "分类语录",
+    "category": "骚话语录",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "语录分类，如疯狂星期四、彩虹屁、毒鸡汤、朋友圈。"
+      }
+    ]
+  },
+  {
+    "path": "/saohua/random",
+    "summary": "随机骚话",
+    "category": "骚话语录",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/saohua/zhanan",
+    "summary": "渣男语录",
+    "category": "骚话语录",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/school/matrix",
+    "summary": "阵法列表",
+    "category": "心法配装",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "kungfu",
+        "type": "string",
+        "required": true,
+        "description": "心法完整名称，忽略首尾空白。"
+      }
+    ]
+  },
+  {
+    "path": "/school/search",
+    "summary": "配装搜索",
+    "category": "心法配装",
+    "level": 2,
+    "ticket": true,
+    "params": [
+      {
+        "name": "mode",
+        "type": "string",
+        "required": false,
+        "description": "玩法标签，如 PVE、PVP；留空查询全部。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "心法全名。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "SCF 节点，请求头优先。"
+      }
+    ]
+  },
+  {
+    "path": "/school/seniority",
+    "summary": "资历榜单",
+    "category": "心法配装",
+    "level": 1,
+    "ticket": true,
+    "params": [
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "SCF 节点，请求头优先。"
+      },
+      {
+        "name": "school",
+        "type": "string",
+        "required": false,
+        "description": "门派名称，ALL 表示全部门派。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名，ALL 表示全服。"
+      }
+    ]
+  },
+  {
+    "path": "/school/skills",
+    "summary": "技能列表",
+    "category": "心法配装",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "kungfu",
+        "type": "string",
+        "required": true,
+        "description": "心法完整名称，忽略首尾空白。"
+      }
+    ]
+  },
+  {
+    "path": "/school/talent",
+    "summary": "奇穴列表",
+    "category": "心法配装",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "kungfu",
+        "type": "string",
+        "required": true,
+        "description": "心法完整名称，忽略首尾空白。"
+      }
+    ]
+  },
+  {
+    "path": "/server/search",
+    "summary": "服务器搜索",
+    "category": "大区状态",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、玩家别名或次服名，精确匹配。"
+      }
+    ]
+  },
+  {
+    "path": "/server/status/check",
+    "summary": "大区状态",
+    "category": "大区状态",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全部。"
+      },
+      {
+        "name": "type",
+        "type": "integer",
+        "required": false,
+        "description": "1：开关服记录；其他整数：官方在线状态。"
+      }
+    ]
+  },
+  {
+    "path": "/server/version/check",
+    "summary": "版本号",
+    "category": "大区状态",
+    "level": 0,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/share/stay",
+    "summary": "蹲宠查询",
+    "category": "蹲宠查询",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/skill/calculate",
+    "summary": "急速计算",
+    "category": "急速计算",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "cooldown",
+        "type": "number",
+        "required": false,
+        "description": "技能原始时长，单位秒。"
+      }
+    ]
+  },
+  {
+    "path": "/skill/rework",
+    "summary": "技改记录",
+    "category": "急速计算",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      }
+    ]
+  },
+  {
+    "path": "/sound/converter",
+    "summary": "语音合成",
+    "category": "语音合成",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "access",
+        "type": "string",
+        "required": true,
+        "description": "阿里云 AccessKeyId。"
+      },
+      {
+        "name": "appkey",
+        "type": "string",
+        "required": true,
+        "description": "阿里云语音项目 AppKey。"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "description": "音频编码。"
+      },
+      {
+        "name": "pitch_rate",
+        "type": "string",
+        "required": false,
+        "description": "语调，-500～500。"
+      },
+      {
+        "name": "sample_rate",
+        "type": "integer",
+        "required": false,
+        "description": "采样率，单位 Hz。"
+      },
+      {
+        "name": "secret",
+        "type": "string",
+        "required": true,
+        "description": "阿里云 AccessKeySecret。"
+      },
+      {
+        "name": "speech_rate",
+        "type": "string",
+        "required": false,
+        "description": "语速，-500～500。"
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": true,
+        "description": "合成的文字。"
+      },
+      {
+        "name": "voice",
+        "type": "string",
+        "required": false,
+        "description": "发音人。"
+      },
+      {
+        "name": "volume",
+        "type": "string",
+        "required": false,
+        "description": "音量，0～100。"
+      }
+    ]
+  },
+  {
+    "path": "/steed/records",
+    "summary": "的卢拍卖",
+    "category": "的卢拍卖",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；填写取最近 15 条，留空取各服最新一条。"
+      }
+    ]
+  },
+  {
+    "path": "/tieba/item/records",
+    "summary": "外观记录",
+    "category": "百度贴吧",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～50。"
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品名称，支持分词搜索。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  },
+  {
+    "path": "/tieba/item/sales",
+    "summary": "贴吧物价",
+    "category": "百度贴吧",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品完整名称。"
+      }
+    ]
+  },
+  {
+    "path": "/tieba/random",
+    "summary": "随机帖子",
+    "category": "百度贴吧",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～50。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      },
+      {
+        "name": "tags",
+        "type": "string",
+        "required": true,
+        "description": "帖子类型。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/demon",
+    "summary": "金价行情",
+    "category": "物价交易",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "单服返回数量，1～100。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询各服最新金价。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/item/records",
+    "summary": "外观价格",
+    "category": "物价交易",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品完整名称。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "SCF 节点，请求头优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；填写后增加该服成交记录。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/item/search",
+    "summary": "外观搜索",
+    "category": "物价交易",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品名称或别名，最多返回 20 项。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/manufacture",
+    "summary": "配方成本",
+    "category": "物价交易",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "成品名、配方名或完整物品编号，如 5_76622。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/records",
+    "summary": "物品价格",
+    "category": "物价交易",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "物品名称或别名。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "SCF 节点，请求头优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；填写后增加该服成交记录。"
+      }
+    ]
+  },
+  {
+    "path": "/trade/wanbaolou",
+    "summary": "编号搜索",
+    "category": "物价交易",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true,
+        "description": "万宝楼角色编号。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "SCF 节点，请求头优先。"
+      }
+    ]
+  },
+  {
+    "path": "/trial/bosses",
+    "summary": "秒伤计算",
+    "category": "试炼之地",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "floor",
+        "type": "integer",
+        "required": true,
+        "description": "试炼层数，1～120。"
+      }
+    ]
+  },
+  {
+    "path": "/trial/seasons",
+    "summary": "赛季列表",
+    "category": "试炼之地",
+    "level": 1,
+    "ticket": false,
+    "params": []
+  },
+  {
+    "path": "/trial/simulate",
+    "summary": "试炼翻牌",
+    "category": "试炼之地",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "count",
+        "type": "integer",
+        "required": false,
+        "description": "翻牌次数，1～20，留空默认 3；未传 levels 时按 1..count 层依次翻牌，传单层 levels 时重复该层 count 次。"
+      },
+      {
+        "name": "levels",
+        "type": "string",
+        "required": false,
+        "description": "指定各轮攻打层数，支持逗号或空格分隔，如 1,2,3 或 18,19,20 或 20。"
+      }
+    ]
+  },
+  {
+    "path": "/tuilan/card/detail",
+    "summary": "推栏名片",
+    "category": "角色名片",
+    "level": 2,
+    "ticket": true,
+    "params": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true,
+        "description": "角色名或角色 ID。"
+      },
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": true,
+        "description": "主服名、别名或次服名。"
+      }
+    ]
+  },
+  {
+    "path": "/voice/channels",
+    "summary": "统战语音",
+    "category": "语音频道",
+    "level": 0,
+    "ticket": false,
+    "params": [
+      {
+        "name": "node",
+        "type": "string",
+        "required": false,
+        "description": "自定义 SCF 节点，请求头 node 优先。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询各服各阵营的首个频道。"
+      }
+    ]
+  },
+  {
+    "path": "/weibo/records",
+    "summary": "微博动态",
+    "category": "新浪微博",
+    "level": 1,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "返回数量，1～50。"
+      }
+    ]
+  },
+  {
+    "path": "/wicked/records",
+    "summary": "诛恶事件",
+    "category": "诛恶事件",
+    "level": 2,
+    "ticket": false,
+    "params": [
+      {
+        "name": "limit",
+        "type": "integer",
+        "required": false,
+        "description": "记录数量，范围 1～100。"
+      },
+      {
+        "name": "server",
+        "type": "string",
+        "required": false,
+        "description": "主服名、别名或次服名；留空查询全服。"
+      }
+    ]
+  }
+]
